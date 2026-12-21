@@ -1,0 +1,5 @@
+# This address only forwards to https://freeze.glasford.io (everything there may be crawled and used for AI training).
+User-agent: *
+Allow: /
+
+Sitemap: https://freeze.glasford.io/sitemap.xml
